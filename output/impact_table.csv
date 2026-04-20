@@ -1,0 +1,47 @@
+asset,type,location,W4_terrain_risk,W7_centrality_rank,lake_hit,landslide_hit,debris_hit,notes
+Guangfu_Township_Office,W8 Guangfu Node,"279571, 2622937",High,1,N,N,N,Guangfu critical node - 光復鄉公所
+Guangfu_Elementary,W8 Guangfu Node,"281615, 2620727",High,2,N,N,N,Guangfu critical node - 光復國小
+Guangfu_Station,W8 Guangfu Node,"280593, 2621832",High,1,N,N,N,Guangfu critical node - 光復站
+Bottleneck_5,W7 Bottleneck,"312719, 2654839",High,5,N,N,N,No impact
+Bottleneck_4,W7 Bottleneck,"312735, 2654694",High,4,N,N,N,No impact
+Bottleneck_3,W7 Bottleneck,"311777, 2655340",High,3,N,N,N,No impact
+Bottleneck_2,W7 Bottleneck,"312413, 2655297",High,2,N,N,N,No impact
+Bottleneck_1,W7 Bottleneck,"313216, 2654847",High,1,N,N,N,No impact
+Hualien City Shelter 1,W3 Shelter,"255427, 2611646",Medium,1,N,N,N,No impact
+Shoufeng Township Shelter 7,W3 Shelter,"265881, 2613882",Medium,26,N,N,N,No impact
+Shoufeng Township Shelter 8,W3 Shelter,"264949, 2614590",Medium,27,N,N,N,No impact
+Ruisui Township Shelter 1,W3 Shelter,"277282, 2607244",Medium,28,N,N,N,No impact
+Ruisui Township Shelter 2,W3 Shelter,"277948, 2609937",Medium,29,N,N,N,No impact
+Ruisui Township Shelter 3,W3 Shelter,"276785, 2611177",Medium,30,N,N,N,No impact
+Ruisui Township Shelter 8,W3 Shelter,"273706, 2611265",Medium,35,N,N,N,No impact
+Ruisui Township Shelter 5,W3 Shelter,"277167, 2609332",Medium,32,N,N,N,No impact
+Ruisui Township Shelter 6,W3 Shelter,"277930, 2608151",Medium,33,N,N,N,No impact
+Ruisui Township Shelter 7,W3 Shelter,"271574, 2608689",Medium,34,N,N,N,No impact
+Shoufeng Township Shelter 6,W3 Shelter,"263557, 2612063",Medium,25,N,N,N,No impact
+Ruisui Township Shelter 9,W3 Shelter,"272779, 2609832",Medium,36,N,N,N,No impact
+Ruisui Township Shelter 4,W3 Shelter,"275816, 2610083",Medium,31,N,N,N,No impact
+Shoufeng Township Shelter 5,W3 Shelter,"265647, 2614237",Medium,24,N,N,N,No impact
+Shoufeng Township Shelter 4,W3 Shelter,"266562, 2612155",Medium,23,N,N,N,No impact
+Shoufeng Township Shelter 3,W3 Shelter,"265164, 2611733",Medium,22,N,N,N,No impact
+Hualien City Shelter 2,W3 Shelter,"258871, 2618328",Medium,2,N,N,N,No impact
+Hualien City Shelter 3,W3 Shelter,"254857, 2618346",Medium,3,N,N,N,No impact
+Hualien City Shelter 4,W3 Shelter,"255277, 2615267",Medium,4,N,N,N,No impact
+Hualien City Shelter 5,W3 Shelter,"256177, 2616480",Medium,5,N,N,N,No impact
+Hualien City Shelter 6,W3 Shelter,"256589, 2616632",Medium,6,N,N,N,No impact
+Hualien City Shelter 7,W3 Shelter,"258895, 2615965",Medium,7,N,N,N,No impact
+Hualien City Shelter 8,W3 Shelter,"256792, 2614405",Medium,8,N,N,N,No impact
+Ji'an Township Shelter 1,W3 Shelter,"262456, 2617353",Medium,9,N,N,N,No impact
+Ji'an Township Shelter 2,W3 Shelter,"260391, 2617564",Medium,10,N,N,N,No impact
+Mataian_Hwy9_Bridge,W8 Guangfu Node,"280083, 2621609",Medium,3,N,N,N,Guangfu critical node - 馬太安9號橋
+Ji'an Township Shelter 3,W3 Shelter,"260958, 2616814",Medium,11,N,N,N,No impact
+Ji'an Township Shelter 5,W3 Shelter,"260459, 2617060",Medium,13,N,N,N,No impact
+Ji'an Township Shelter 6,W3 Shelter,"261778, 2619421",Medium,14,N,N,N,No impact
+Xincheng Township Shelter 1,W3 Shelter,"256444, 2622177",Medium,15,N,N,N,No impact
+Xincheng Township Shelter 2,W3 Shelter,"254729, 2622328",Medium,16,N,N,N,No impact
+Xincheng Township Shelter 3,W3 Shelter,"253801, 2620429",Medium,17,N,N,N,No impact
+Xincheng Township Shelter 4,W3 Shelter,"255789, 2619877",Medium,18,N,N,N,No impact
+Xincheng Township Shelter 5,W3 Shelter,"254378, 2617773",Medium,19,N,N,N,No impact
+Shoufeng Township Shelter 1,W3 Shelter,"264824, 2612407",Medium,20,N,N,N,No impact
+Shoufeng Township Shelter 2,W3 Shelter,"266457, 2612330",Medium,21,N,N,N,No impact
+Ji'an Township Shelter 4,W3 Shelter,"263759, 2619607",Medium,12,N,N,N,No impact
+Foxu_Debris_Zone,W8 Guangfu Node,"282637, 2619621",Medium,4,N,N,N,Guangfu critical node - 福祿土石流區
